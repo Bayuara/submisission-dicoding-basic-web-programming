@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-list ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  padding: 0.5rem 1.5rem;
+  border-radius: 999px;
+}
+
+.nav-list a:hover {
+  background-color: #425c77;
+  color: #fff;
+}
+
+main {
+  flex: 1;
+  max-width: 1200px;
+  margin: auto;
+  padding: 3rem 1.5rem;
+}
+
+.hero-content {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  color: #425c77;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.about-card {
+  background-color: #fff;
+  padding: 1.75rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.about-card h2 {
+  margin-bottom: 0.75rem;
+  color: #425c77;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  max-width: 280px;
+  width: 100%;
+}
+
+aside {
+  position: fixed;
+  right: 1.25rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.social-media {
+  background-color: #2f435a;
+  padding: 0.75rem;
+  border-radius: 999px;
+}
+
+.social-media ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.social-media a {
+  width: 42px;
+  height: 42px;
+  background-color: #425c77;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.social-media img {
+  width: 20px;
+}
+
+footer {
+  background-color: #425c77;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  aside {
+    display: none;
+  }
+}
